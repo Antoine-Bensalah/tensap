@@ -194,5 +194,5 @@ all of them).
   tensor subspaces, with a TT core.
 - Examples: {ref}`sphx_glr_generated_examples_linear_systems_poisson_tucker.py`,
   {ref}`sphx_glr_generated_examples_linear_systems_greedy_with_updates.py`,
-  Greedy construction of anisotropic tensor subspaces.
+  {ref}`sphx_glr_generated_examples_linear_systems_anisotropic_greedy.py`.
 - Use case: {ref}`sphx_glr_generated_use_cases_parametric_diffusion_reaction.py`.
