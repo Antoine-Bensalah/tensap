@@ -12,3 +12,7 @@ _build
 numerics/*
 prototype/*
 .vscode
+# Everything the build of the documentation makes (see doc/README.md).
+doc/generated/*
+!doc/generated/README.md
+doc/sg_execution_times.rst

@@ -8,9 +8,14 @@ if "%SPHINXBUILD%" == "" (
 	set SPHINXBUILD=sphinx-build
 )
 set SOURCEDIR=.
+set CONFDIR=tooling
 set BUILDDIR=_build
 
 if "%1" == "" goto help
+if "%1" == "fast" (
+	%SPHINXBUILD% -M html %SOURCEDIR% %BUILDDIR% -c %CONFDIR% %SPHINXOPTS% -D plot_gallery=0 %O%
+	goto end
+)
 
 %SPHINXBUILD% >NUL 2>NUL
 if errorlevel 9009 (
@@ -25,11 +30,11 @@ if errorlevel 9009 (
 	exit /b 1
 )
 
-%SPHINXBUILD% -M %1 %SOURCEDIR% %BUILDDIR% %SPHINXOPTS% %O%
+%SPHINXBUILD% -M %1 %SOURCEDIR% %BUILDDIR% -c %CONFDIR% %SPHINXOPTS% %O%
 goto end
 
 :help
-%SPHINXBUILD% -M help %SOURCEDIR% %BUILDDIR% %SPHINXOPTS% %O%
+%SPHINXBUILD% -M help %SOURCEDIR% %BUILDDIR% -c %CONFDIR% %SPHINXOPTS% %O%
 
 :end
 popd
