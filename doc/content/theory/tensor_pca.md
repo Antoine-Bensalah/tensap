@@ -21,6 +21,6 @@ prescribed rank or a prescribed precision, and an adaptive number of samples
   {py:class}`~tensap.FunctionalTensorPrincipalComponentAnalysis` (functions),
   with the methods `hopca`, `tucker_approximation`,
   `tree_based_approximation` and `tt_approximation`.
-- Examples: Principal component analysis of tensors,
-  Principal component analysis of multivariate functions,
-  Principal component analysis of a tensorized function.
+- Examples: {ref}`sphx_glr_generated_examples_truncation_tensor_pca.py`,
+  {ref}`sphx_glr_generated_examples_truncation_functional_tensor_pca.py`,
+  {ref}`sphx_glr_generated_examples_truncation_tensorized_function_pca.py`.

@@ -48,5 +48,5 @@ dimension.
   a bounded norm (`with_bounded_norm`), boxes (`bounded_by`), margins
   (`get_margin`, `get_reduced_margin`).
 - {py:class}`~tensap.FullTensorGrid`, {py:class}`~tensap.SparseTensorGrid`.
-- Examples: Multi-indices,
-  Functions, tensor grids and functional bases.
+- Examples: {ref}`sphx_glr_generated_examples_functions_multi_indices.py`,
+  {ref}`sphx_glr_generated_examples_functions_functions_bases_grids.py`.

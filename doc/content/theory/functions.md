@@ -134,6 +134,6 @@ Tensorization and quantized tensor trains.
 - Functions: {py:class}`~tensap.FunctionalBasisArray` (a function on a
   basis), {py:class}`~tensap.FunctionalTensor` (coefficients in a tensor
   format), {py:class}`~tensap.TensorizedFunction`.
-- Examples: Measures and random variables,
-  Orthonormal polynomials,
-  Functions, tensor grids and functional bases.
+- Examples: {ref}`sphx_glr_generated_examples_functions_measures.py`,
+  {ref}`sphx_glr_generated_examples_functions_orthonormal_polynomials.py`,
+  {ref}`sphx_glr_generated_examples_functions_functions_bases_grids.py`.
