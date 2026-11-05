@@ -83,6 +83,7 @@ Iterative, greedy and alternating solvers in tensor formats.
 Finite volumes and staggered grids in quantized tensor trains.
 
 {doc}`Theory </content/theory/part_pde>`
+{doc}`API </content/api/tensorized_pde_discretization>`
 :::
 
 ::::
