@@ -74,6 +74,7 @@ Interpolation, learning from samples, Poincaré learning.
 Iterative, greedy and alternating solvers in tensor formats.
 
 {doc}`Theory </content/theory/part_equations>`
+{ref}`Examples <sphx_glr_generated_examples_linear_systems>`
 {doc}`API </content/api/solvers>`
 :::
 
