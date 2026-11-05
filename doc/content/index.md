@@ -27,7 +27,7 @@
 The six chapters of the documentation. Each one has its pages in
 Theory & Methods, its examples in the
 index, and its classes in the
-index.
+{doc}`/content/api/index`.
 
 ::::{grid} 1 2 3 3
 :gutter: 2
@@ -39,4 +39,5 @@ index.
 :hidden:
 :maxdepth: 2
 
+/content/api/index
 ```
