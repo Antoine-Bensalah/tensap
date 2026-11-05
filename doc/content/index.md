@@ -33,6 +33,48 @@ index, and its classes in the
 :gutter: 2
 :class-container: tensap-cards tensap-chapters
 
+:::{grid-item-card} {octicon}`apps;1.4em` 1 Tensors and tensor networks
+
+Full, canonical, Tucker, tree-based and tensor-train formats.
+
+{doc}`Theory </content/theory/part_tensors>`
+:::
+
+:::{grid-item-card} {octicon}`graph;1.4em` 2 Functions in tensor formats
+
+Measures, bases, multi-indices and grids, tensorization.
+
+{doc}`Theory </content/theory/part_functions>`
+:::
+
+:::{grid-item-card} {octicon}`fold;1.4em` 3 Truncation
+
+Truncation by singular value decompositions, tensor PCA.
+
+{doc}`Theory </content/theory/part_truncation>`
+:::
+
+:::{grid-item-card} {octicon}`cpu;1.4em` 4 Approximation and learning
+
+Interpolation, learning from samples, Poincaré learning.
+
+{doc}`Theory </content/theory/part_learning>`
+:::
+
+:::{grid-item-card} {octicon}`stack;1.4em` 5 Linear systems
+
+Iterative, greedy and alternating solvers in tensor formats.
+
+{doc}`Theory </content/theory/part_equations>`
+:::
+
+:::{grid-item-card} {octicon}`table;1.4em` 6 PDEs in QTT format
+
+Finite volumes and staggered grids in quantized tensor trains.
+
+{doc}`Theory </content/theory/part_pde>`
+:::
+
 ::::
 
 ```{toctree}
