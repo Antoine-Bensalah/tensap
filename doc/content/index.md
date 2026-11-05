@@ -85,6 +85,7 @@ Finite volumes and staggered grids in quantized tensor trains.
 :hidden:
 :maxdepth: 2
 
+/content/getting_started/index
 /content/theory/index
 /content/api/index
 /content/bibliography/bibliography
