@@ -53,6 +53,10 @@ doc = [
   "sphinxcontrib-bibtex", "sphinx-design",
   # The drawn thumbnails, converted from SVG (needs the Cairo library).
   "cairosvg",
+  # Executed examples of the gallery.
+  "matplotlib", "scikit-learn",
+  # digits_recognition uses a cross-entropy loss written with tensorflow.
+  "tensorflow",
 ]
 
 [project.urls]
