@@ -85,6 +85,35 @@ Finite volumes and staggered grids in quantized tensor trains.
 
 ::::
 
+## Use Cases
+
+Complete problems, where several methods are compared:
+{doc}`all the Use Cases </generated/use_cases/index>`.
+
+::::{grid} 2 3 6 6
+:gutter: 2
+:class-container: tensap-cards tensap-use-cases
+
+:::{grid-item-card} Borehole surrogate
+:img-top: gallery/use_cases/borehole.svg
+:link: sphx_glr_generated_use_cases_borehole.py
+:link-type: ref
+:::
+
+:::{grid-item-card} Borehole, Poincaré features
+:img-top: gallery/use_cases/borehole_features.svg
+:link: sphx_glr_generated_use_cases_borehole_features.py
+:link-type: ref
+:::
+
+:::{grid-item-card} Density estimation
+:img-top: gallery/use_cases/density_estimation.svg
+:link: sphx_glr_generated_use_cases_density_estimation.py
+:link-type: ref
+:::
+
+::::
+
 ```{toctree}
 :hidden:
 :maxdepth: 2
@@ -92,6 +121,7 @@ Finite volumes and staggered grids in quantized tensor trains.
 /content/getting_started/index
 /content/theory/index
 /generated/examples/index
+/generated/use_cases/index
 /content/api/index
 /content/contributing/index
 /content/bibliography/bibliography
