@@ -26,7 +26,7 @@
 
 The six chapters of the documentation. Each one has its pages in
 {doc}`/content/theory/index`, its examples in the
-index, and its classes in the
+{doc}`/generated/examples/index`, and its classes in the
 {doc}`/content/api/index`.
 
 ::::{grid} 1 2 3 3
@@ -38,6 +38,7 @@ index, and its classes in the
 Full, canonical, Tucker, tree-based and tensor-train formats.
 
 {doc}`Theory </content/theory/part_tensors>`
+{ref}`Examples <sphx_glr_generated_examples_tensors>`
 :::
 
 :::{grid-item-card} {octicon}`graph;1.4em` 2 Functions in tensor formats
@@ -45,6 +46,7 @@ Full, canonical, Tucker, tree-based and tensor-train formats.
 Measures, bases, multi-indices and grids, tensorization.
 
 {doc}`Theory </content/theory/part_functions>`
+{ref}`Examples <sphx_glr_generated_examples_functions>`
 :::
 
 :::{grid-item-card} {octicon}`fold;1.4em` 3 Truncation
@@ -52,6 +54,7 @@ Measures, bases, multi-indices and grids, tensorization.
 Truncation by singular value decompositions, tensor PCA.
 
 {doc}`Theory </content/theory/part_truncation>`
+{ref}`Examples <sphx_glr_generated_examples_truncation>`
 :::
 
 :::{grid-item-card} {octicon}`cpu;1.4em` 4 Approximation and learning
@@ -59,6 +62,7 @@ Truncation by singular value decompositions, tensor PCA.
 Interpolation, learning from samples, Poincaré learning.
 
 {doc}`Theory </content/theory/part_learning>`
+{ref}`Examples <sphx_glr_generated_examples_learning>`
 :::
 
 :::{grid-item-card} {octicon}`stack;1.4em` 5 Linear systems
@@ -83,6 +87,7 @@ Finite volumes and staggered grids in quantized tensor trains.
 
 /content/getting_started/index
 /content/theory/index
+/generated/examples/index
 /content/api/index
 /content/contributing/index
 /content/bibliography/bibliography

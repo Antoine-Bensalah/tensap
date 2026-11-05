@@ -168,4 +168,4 @@ with the rank of the matrix.
   orthonormal columns. `FullTensor.reshape` and the matricizations number
   the multi-indices in column-major order, the first index varying fastest,
   as in Matlab.
-- Example: Full tensors.
+- Example: {ref}`sphx_glr_generated_examples_tensors_full_tensor.py`.

@@ -32,7 +32,7 @@ or greedy algorithms as in {doc}`learning`.
   `projection`, `least_squares_projection` (for instance
   {py:class}`~tensap.FunctionalBasis`).
 - Examples:
-  Interpolation, projection and least squares on a functional basis,
-  Magic points,
-  Interpolation in a sparse tensor product basis,
-  Least squares in a sparse tensor product basis.
+  {ref}`sphx_glr_generated_examples_learning_functional_basis_approximation.py`,
+  {ref}`sphx_glr_generated_examples_learning_magic_points.py`,
+  {ref}`sphx_glr_generated_examples_learning_interpolation_tensor.py`,
+  {ref}`sphx_glr_generated_examples_learning_least_squares_tensor.py`.

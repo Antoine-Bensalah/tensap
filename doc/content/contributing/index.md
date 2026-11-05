@@ -84,7 +84,7 @@ Write mathematics as in LaTeX, between `$...$` or `$$...$$`. The macros of
 `\Tc`) are also defined for MathJax in `doc/tooling/conf.py`, so that the HTML pages and the LaTeX manual use
 the same notations. Link a class or a function to its API page with
 `` {py:class}`~tensap.FullTensor` `` (or `{py:func}` for a function), and an
-example of the gallery with `` Full tensors ``.
+example of the gallery with `` {ref}`sphx_glr_generated_examples_tensors_full_tensor.py` ``.
 
 ## Citing a reference
 

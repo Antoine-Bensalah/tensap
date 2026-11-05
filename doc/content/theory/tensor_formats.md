@@ -153,5 +153,5 @@ equations (Galerkin updates).
 - {py:class}`~tensap.CanonicalTensor` represents a canonical tensor
   $\sum_k C(k)\, U^1(i_1, k) \cdots U^d(i_d, k)$ by its coefficients and
   its factors, with the same operations.
-- Examples: Dimension trees,
-  Tree-based tensors.
+- Examples: {ref}`sphx_glr_generated_examples_tensors_dimension_tree.py`,
+  {ref}`sphx_glr_generated_examples_tensors_tree_based_tensor.py`.

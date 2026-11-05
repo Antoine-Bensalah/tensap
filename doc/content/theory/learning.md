@@ -91,7 +91,7 @@ selected by a test error or by a cross-validation estimate of the error
 - Tensor formats: {py:class}`~tensap.CanonicalTensorLearning`,
   {py:class}`~tensap.TreeBasedTensorLearning` (options `rank_adaptation`,
   `tree_adaptation`, `model_selection`).
-- Examples: Learning in canonical tensor format,
-  Learning in tree-based tensor format,
-  Density estimation in tree-based tensor format.
+- Examples: {ref}`sphx_glr_generated_examples_learning_canonical_tensor_learning.py`,
+  {ref}`sphx_glr_generated_examples_learning_tree_based_tensor_learning.py`,
+  {ref}`sphx_glr_generated_examples_learning_tree_based_tensor_density_learning.py`.
 

@@ -30,9 +30,9 @@ $(g(X), u(X))$, as in {doc}`learning`.
   {py:class}`~tensap.PoincareLossVectorSpaceTruncated`, in the sub-package
   `tensap.poincare_learning`.
 - Examples:
-  Poincaré learning,
-  Poincaré learning with a surrogate,
-  Greedy Poincaré learning with a surrogate,
-  Collective Poincaré learning with a surrogate,
+  {ref}`sphx_glr_generated_examples_learning_poincare_learning.py`,
+  {ref}`sphx_glr_generated_examples_learning_poincare_learning_surrogate.py`,
+  {ref}`sphx_glr_generated_examples_learning_poincare_learning_surrogate_greedy.py`,
+  {ref}`sphx_glr_generated_examples_learning_poincare_learning_surrogate_collective.py`,
   and the Use Case
   Borehole, episode 2: the quantity that drives the flow.

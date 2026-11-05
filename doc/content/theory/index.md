@@ -4,7 +4,7 @@ This section presents the mathematical objects of tensap and the methods that
 work on them, with the notations used throughout the documentation. Each
 page links the classes it describes to their entry in the
 {doc}`/content/api/index`, and to the examples of the
-index that use them. References are listed in the
+{doc}`/generated/examples/index` that use them. References are listed in the
 {ref}`bibliography`.
 
 The pages follow A. Nouy's course on tensor networks for scientific
@@ -57,6 +57,9 @@ The notation is that of A. Nouy's courses and survey {cite:p}`Nouy2017book`.
 | {doc}`part_learning` | Interpolation and projection, learning from samples, Poincaré learning |
 | {doc}`part_equations` | Linear systems in tensor formats: truncated iterations, greedy and alternating solvers, preconditioning |
 | {doc}`part_pde` | Discretization of PDEs in QTT format: finite volumes, staggered grid |
+
+The {doc}`/generated/examples/index` has the same six chapters, in the same
+order.
 
 ```{toctree}
 :hidden:
