@@ -35,4 +35,4 @@ $(g(X), u(X))$, as in {doc}`learning`.
   {ref}`sphx_glr_generated_examples_learning_poincare_learning_surrogate_greedy.py`,
   {ref}`sphx_glr_generated_examples_learning_poincare_learning_surrogate_collective.py`,
   and the Use Case
-  Borehole, episode 2: the quantity that drives the flow.
+  {ref}`sphx_glr_generated_use_cases_borehole_features.py`.
