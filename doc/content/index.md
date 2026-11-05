@@ -25,7 +25,7 @@
 ## What tensap does
 
 The six chapters of the documentation. Each one has its pages in
-Theory & Methods, its examples in the
+{doc}`/content/theory/index`, its examples in the
 index, and its classes in the
 {doc}`/content/api/index`.
 
@@ -39,5 +39,7 @@ index, and its classes in the
 :hidden:
 :maxdepth: 2
 
+/content/theory/index
 /content/api/index
+/content/bibliography/bibliography
 ```
