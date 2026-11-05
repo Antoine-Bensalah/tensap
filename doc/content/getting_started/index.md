@@ -20,7 +20,7 @@ conda install -c conda-forge tensap
 ```
 
 To work on tensap itself, install it from the sources, in editable mode, with
-the tools to build the documentation (see Contributing):
+the tools to build the documentation (see {ref}`contributing`):
 
 ```bash
 git clone https://github.com/anthony-nouy/tensap.git
