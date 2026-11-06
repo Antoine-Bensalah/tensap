@@ -14,7 +14,7 @@ solution is sought as a tensor train
 :math:`u(i_1, \dots, i_6) = C^1(i_1) C^2(i_2) \cdots C^6(i_6)`, with
 :math:`C^\nu(i_\nu)` a matrix of size :math:`r_{\nu-1} \times r_\nu`. We
 compare the residual and the TT ranks reached by the three algorithms.
-See Alternating solvers in tensor-train format: ALS, DMRG and AMEn.
+See :ref:`theory-tt-solvers`.
 """
 
 # Copyright (c) 2020-2026, Anthony Nouy, Erwan Grelier and contributors
