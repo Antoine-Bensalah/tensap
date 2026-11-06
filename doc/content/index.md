@@ -115,6 +115,12 @@ Complete problems, where several methods are compared:
 :link-type: ref
 :::
 
+:::{grid-item-card} High-dimensional Poisson
+:img-top: gallery/use_cases/high_dimensional_poisson.svg
+:link: sphx_glr_generated_use_cases_high_dimensional_poisson.py
+:link-type: ref
+:::
+
 ::::
 
 ```{toctree}
