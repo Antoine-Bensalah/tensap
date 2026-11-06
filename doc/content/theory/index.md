@@ -61,6 +61,9 @@ The notation is that of A. Nouy's courses and survey {cite:p}`Nouy2017book`.
 The {doc}`/generated/examples/index` has the same six chapters, in the same
 order.
 
+The {doc}`glossary` gives short definitions of the terms used in these
+pages, with links to the pages that develop them.
+
 ```{toctree}
 :hidden:
 :maxdepth: 2
@@ -72,4 +75,5 @@ part_truncation
 part_learning
 part_equations
 part_pde
+glossary
 ```
