@@ -62,7 +62,7 @@ of the core of $A$:
   adaptation, from the current core;
 - **tree-based core**: alternating minimization over the nodes of the tree,
   the local problem of each node being built by the contractions along the
-  tree, without forming the full core (Tree contractions and local problems on tree-based cores).
+  tree, without forming the full core ({ref}`theory-tree-contractions`).
 
 ## Update of the frames
 

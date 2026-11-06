@@ -141,4 +141,9 @@ anisotropic enrichment
   dimensions with the largest estimated errors are enriched. See
   {doc}`greedy`.
 
+Kronecker sum
+  An operator $S_1 \otimes I \otimes \cdots + \dots + I \otimes \cdots
+  \otimes S_n$, inverted by fast diagonalization. See
+  {doc}`tree_contractions`.
+
 ```
