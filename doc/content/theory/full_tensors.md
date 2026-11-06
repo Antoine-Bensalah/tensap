@@ -48,7 +48,7 @@ entries and their indices ({py:class}`~tensap.SparseTensor`), and a
 *diagonal* tensor, with $N_1 = \dots = N_d = N$ and $u(i_1, \dots, i_d) = 0$
 unless $i_1 = \dots = i_d$, stores its $N$ diagonal entries
 ({py:class}`~tensap.DiagonalTensor`). A diagonal tensor is the core of a
-tensor in canonical format (Tucker and canonical formats).
+tensor in canonical format ({ref}`theory-tucker-canonical`).
 
 ## Operations
 
@@ -145,12 +145,12 @@ $\sigma^\alpha_1 \ge \sigma^\alpha_2 \ge \dots \ge 0$, defines the
 *$\alpha$-singular values* $\sigma^\alpha_k$ and the *$\alpha$-principal
 components* $v^\alpha_k$ of $u$. The $\alpha$-rank is the number of non-zero
 $\alpha$-singular values, and the truncation of this decomposition gives the
-best approximation with a bounded $\alpha$-rank (Truncation).
+best approximation with a bounded $\alpha$-rank ({ref}`theory-truncation`).
 
 **The canonical rank.** The smallest number of elementary tensors whose sum
 is $u$ is its *canonical rank* $\rank(u)$, and
 $\rank_\alpha(u) \le \rank(u)$ for every $\alpha$
-(Tucker and canonical formats). For $d = 2$, all these ranks coincide
+({ref}`theory-tucker-canonical`). For $d = 2$, all these ranks coincide
 with the rank of the matrix.
 
 ## In tensap

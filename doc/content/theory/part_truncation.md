@@ -8,5 +8,6 @@ component analysis of tensors.
 ```{toctree}
 :maxdepth: 1
 
+truncation
 tensor_pca
 ```

@@ -80,7 +80,7 @@ of children. Particular cases:
 - the **Tucker format**, for the trivial tree
   $T = \{\{1\}, \dots, \{d\}, D\}$: the core $C^D$ and the leaves
   $C^\nu$, $u(i_1, \dots, i_d) = \sum_{k} C^D(k_1, \dots, k_d)\,
-  C^1(i_1, k_1) \cdots C^d(i_d, k_d)$ (Tucker and canonical formats);
+  C^1(i_1, k_1) \cdots C^d(i_d, k_d)$ ({ref}`theory-tucker-canonical`);
 - the **hierarchical Tucker format**, for a binary tree;
 - the **tensor train Tucker format**, for a linear binary tree.
 
@@ -116,7 +116,7 @@ with orthonormal families $(v_k)$ and $(w_l)$. The $\alpha$-singular values
 of $u$ are then those of the small matrix $C^\alpha$, matricized with its
 parent index on one side: they are computed node by node without forming the
 tensor, and give the $\alpha$-ranks and the truncation of $u$
-(Truncation).
+({ref}`theory-truncation`).
 
 ## Changing the tree
 

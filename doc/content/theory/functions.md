@@ -105,7 +105,7 @@ $\varphi^{(\nu)}(x_\nu)$, at a cost proportional to the storage of $a$.
 
 With an orthonormal basis, the $L^2_\mu$ norm of $f$ is the canonical norm of
 its tensor of coefficients: the approximation of $f$ is the approximation of
-$a$, and the truncation of $a$ (Truncation) controls the error
+$a$, and the truncation of $a$ ({ref}`theory-truncation`) controls the error
 on $f$.
 
 **Tensorized functions.** A function of one variable on $[0, 1)$ can also be

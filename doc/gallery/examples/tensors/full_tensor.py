@@ -139,7 +139,7 @@ print(P.data)
 # the singular values of its matricization :math:`M_{\{\nu\}}(u)`. The
 # number of non-zero ones is the :math:`\nu`-rank, and their decay tells
 # how well :math:`u` can be compressed in the dimension :math:`\nu`
-# (Truncation). ``singular_values`` returns them for each of
+# (:ref:`theory-truncation`). ``singular_values`` returns them for each of
 # the 6 dimensions of ``TENSOR_3``, plotted below (titles with dimensions
 # numbered from 0).
 SIN_VAL = TENSOR_3.singular_values()
