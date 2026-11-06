@@ -109,6 +109,12 @@ Complete problems, where several methods are compared:
 :link-type: ref
 :::
 
+:::{grid-item-card} Parametric diffusion-reaction
+:img-top: gallery/use_cases/parametric_diffusion_reaction.svg
+:link: sphx_glr_generated_use_cases_parametric_diffusion_reaction.py
+:link-type: ref
+:::
+
 ::::
 
 ```{toctree}
