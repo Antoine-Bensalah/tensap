@@ -243,7 +243,7 @@ leaves are moved back to the frames.
 
 **TT core.** A Tucker tensor with a tensor-train core is truncated by the
 rounding of its core and truncated SVDs of its frames
-(Tensor trains).
+({ref}`theory-tensor-trains`).
 
 **Operators** are truncated as their vectorization, the matrices of their
 frames being seen as vectors: the norm is then the Frobenius norm.

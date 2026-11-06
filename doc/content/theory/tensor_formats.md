@@ -89,7 +89,7 @@ only for the nodes of a subset $A \subset T$, the *active* nodes, which
 contains all the interior nodes. An inactive leaf has no tensor: the index of
 its parent is directly the physical index. The **tensor-train format** is the
 degenerate format of a linear tree in which only the first leaf is active,
-$A = \{\{1\}, \{1, 2\}, \dots, D\}$ (Tensor trains).
+$A = \{\{1\}, \{1, 2\}, \dots, D\}$ ({ref}`theory-tensor-trains`).
 
 **Vector-valued tensors.** If the rank $r_D$ of the root is larger than 1,
 the network represents a tensor of order $d + 1$, with the additional index

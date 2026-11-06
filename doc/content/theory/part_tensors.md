@@ -11,4 +11,5 @@ format.
 full_tensors
 tucker_canonical
 tensor_formats
+tensor_trains
 ```

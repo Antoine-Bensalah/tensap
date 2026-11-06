@@ -12,7 +12,7 @@ A tensor train of order :math:`d` is a chain of cores
 storage :math:`\\sum_\\nu r_{\\nu-1} N_\\nu r_\\nu` is linear in :math:`d`.
 We follow a tensor of order 5 through compression, sums, products and the
 application of an operator, and watch its ranks. See
-Tensor trains.
+:ref:`theory-tensor-trains`.
 """
 
 # Copyright (c) 2020-2026, Anthony Nouy, Erwan Grelier and contributors
