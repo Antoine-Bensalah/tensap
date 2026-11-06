@@ -122,6 +122,12 @@ Complete problems, where several methods are compared:
 :link-type: ref
 :::
 
+:::{grid-item-card} Taylor-Green vortex
+:img-top: gallery/use_cases/taylor_green_vortex.svg
+:link: sphx_glr_generated_use_cases_taylor_green_vortex.py
+:link-type: ref
+:::
+
 ::::
 
 ```{toctree}
