@@ -10,7 +10,7 @@ Each variable :math:`x_\\nu \\in [0, 1)` is written
 :math:`(i_{\\nu,1}, \\dots, i_{\\nu,L})` of :math:`i_\\nu` in base
 :math:`b`, so that a function of :math:`d = 4` variables becomes a
 function of :math:`(L + 1) d` variables, approximated in tree-based format
-by principal component analysis. See Tensorization and quantized tensor trains and
+by principal component analysis. See :ref:`theory-qtt` and
 :ref:`theory-tensor-pca`.
 
 This example comes from the script

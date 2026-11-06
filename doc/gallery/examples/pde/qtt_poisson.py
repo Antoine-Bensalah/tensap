@@ -13,7 +13,7 @@ with :math:`u = 0` on the boundary. On a grid of :math:`2^{L_1} \times
 QTT format: each cell index is split into its binary digits, and the
 grid function becomes a tensor train of order :math:`L_1 + L_2` with
 modes of size 2. We look at the accuracy, the time and the QTT ranks of
-the solution. See Cell-centred finite volumes in QTT format and Tensorization and quantized tensor trains.
+the solution. See :ref:`theory-finite-volumes` and :ref:`theory-qtt`.
 
 This example comes from the script
 ``test/non_regression_scripts/solvers/tutorial_qtt_tt_solvers.py``, on

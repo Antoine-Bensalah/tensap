@@ -7,4 +7,6 @@ incompressible flows.
 ```{toctree}
 :maxdepth: 1
 
+finite_volumes
+staggered
 ```

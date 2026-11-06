@@ -10,7 +10,7 @@ A function :math:`f` on :math:`[0, 1)` is identified with a function of
 :math:`x = b^{-L}(i + y)`, and :math:`f_L` is learned from :math:`n = 200`
 samples by least squares, :math:`\\min_{v} \\frac1n \\sum_{k=1}^{n}
 (f(x_k) - v(x_k))^2`, with :math:`v` in tree-based tensor format. Here
-:math:`b = 5` and :math:`L = 4`. See Tensorization and quantized tensor trains and
+:math:`b = 5` and :math:`L = 4`. See :ref:`theory-qtt` and
 :ref:`theory-tensor-learning`.
 
 This example comes from the script

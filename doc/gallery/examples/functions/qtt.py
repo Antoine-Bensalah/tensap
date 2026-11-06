@@ -13,7 +13,7 @@ significant first, and the vector
 functions and structured matrices have QTT ranks independent of
 :math:`L`: the storage grows like :math:`L`, the logarithm of the number
 of points. We look at these ranks for a few functions and for the second
-difference matrix. See Tensorization and quantized tensor trains.
+difference matrix. See :ref:`theory-qtt`.
 """
 
 # Copyright (c) 2020-2026, Anthony Nouy, Erwan Grelier and contributors

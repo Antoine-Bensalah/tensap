@@ -11,7 +11,7 @@ Writing :math:`x \in [0, 1)` as :math:`x = b^{-L}(i + y)`, with
 :math:`L + 1` variables, :math:`f(x) = f_L(i_1, \dots, i_L, y)`. We
 interpolate :math:`f_L` in a tensor product basis, then truncate its tensor of
 coefficients in tensor train format, and look at the ranks, the storage and
-the error for decreasing tolerances. See Tensorization and quantized tensor trains.
+the error for decreasing tolerances. See :ref:`theory-qtt`.
 
 This example comes from the script
 ``test/non_regression_scripts/functions/tutorial_TensorizedFunction.py``.
