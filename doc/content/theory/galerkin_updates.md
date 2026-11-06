@@ -58,7 +58,7 @@ of the core of $A$:
 - **TT core**: $A_c$ is a TT operator, whose cores $\sum_l G^\nu_A(a, l, b)
   P^{(\nu)}_l$ absorb the projected frames, and $b_c$ a TT tensor: the
   problem on the core is solved by the solvers in tensor-train format
-  (Alternating solvers in tensor-train format: ALS, DMRG and AMEn), ALS at fixed ranks, DMRG or AMEn with rank
+  ({ref}`theory-tt-solvers`), ALS at fixed ranks, DMRG or AMEn with rank
   adaptation, from the current core;
 - **tree-based core**: alternating minimization over the nodes of the tree,
   the local problem of each node being built by the contractions along the
