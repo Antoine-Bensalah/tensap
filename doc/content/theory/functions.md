@@ -111,7 +111,7 @@ on $f$.
 **Tensorized functions.** A function of one variable on $[0, 1)$ can also be
 identified with a function of $L + 1$ variables, by the digits of its argument
 in base $b$, and approximated in a tensor format: see
-Tensorization and quantized tensor trains.
+{ref}`theory-qtt`.
 
 ## In tensap
 
