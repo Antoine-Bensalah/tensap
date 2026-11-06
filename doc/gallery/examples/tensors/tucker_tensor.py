@@ -15,7 +15,7 @@ a set of vectors (:class:`~tensap.FrameVector`) or of matrices
 :math:`\\sum_\\nu N_\\nu R_\\nu + \\prod_\\nu R_\\nu` is small when the
 representation rank :math:`(R_1, \\dots, R_d)` is. We compute with such
 tensors and with the discrete Laplacian in this format, and recompress them.
-See Tucker and canonical formats.
+See :ref:`theory-tucker-canonical`.
 """
 
 # Copyright (c) 2020-2026, Anthony Nouy, Erwan Grelier and contributors

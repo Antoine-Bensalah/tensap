@@ -12,7 +12,7 @@ returning its entries :math:`u(i_1, \\dots, i_d)`. For a set of dimensions
 singular vectors of the matricization :math:`M_\\alpha(u)`, are estimated
 from a few entries, and give approximations of :math:`u` with prescribed
 :math:`\\alpha`-ranks or precision. See :ref:`theory-tensor-pca` and
-Truncation.
+:ref:`theory-truncation`.
 
 This example comes from the script
 ``test/non_regression_scripts/approximation/tutorial_PCA_TensorPrincipalComponentAnalysis.py``.

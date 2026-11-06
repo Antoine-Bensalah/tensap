@@ -49,7 +49,7 @@ packages = ["tensap",
 [project.optional-dependencies]
 doc = [
   "sphinx", "numpydoc", "sphinx-gallery", "myst-parser", "pydata-sphinx-theme",
-  "sphinxcontrib-bibtex", "sphinx-design",
+  "sphinxcontrib-bibtex", "sphinx-design", "sphinx-proof",
   # The drawn thumbnails, converted from SVG (needs the Cairo library).
   "cairosvg",
   # Executed examples of the gallery.

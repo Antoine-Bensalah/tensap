@@ -11,7 +11,7 @@ truncation computes a tensor :math:`u_r` of small ranks with
 matricizations :math:`M_\\alpha(u)`. Here :math:`u` is a full tensor of
 order 6, the values of a function on a grid, and we compare the ranks and
 storage of its truncations in Tucker, tree-based and tensor-train formats,
-and for different orderings of the dimensions. See Truncation.
+and for different orderings of the dimensions. See :ref:`theory-truncation`.
 
 This example comes from the script
 ``test/non_regression_scripts/tensor_algebra/tutorial_tensor_truncation.py``.

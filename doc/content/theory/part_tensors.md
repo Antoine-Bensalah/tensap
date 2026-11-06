@@ -9,5 +9,6 @@ format.
 :maxdepth: 1
 
 full_tensors
+tucker_canonical
 tensor_formats
 ```

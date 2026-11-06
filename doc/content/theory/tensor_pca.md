@@ -2,7 +2,7 @@
 # Truncation from samples: tensor PCA
 
 When the tensor, or the function, cannot be stored in full but can be
-evaluated at chosen points, the truncation of Truncation is estimated
+evaluated at chosen points, the truncation of {doc}`truncation` is estimated
 from samples: this is the principal component analysis of tensors.
 
 For each node $\alpha$ of a dimension tree, the $\alpha$-principal subspace
