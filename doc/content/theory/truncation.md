@@ -226,12 +226,12 @@ format is preserved.
 **Diagonal core.** The canonical format has no SVD, and the set of tensors
 of canonical rank at most $r$ is not closed for $d \ge 3$
 ({ref}`theory-tucker-canonical`). A tensor $u$ with a diagonal core is
-recompressed by the greedy algorithm (Greedy algorithms and alternating least squares) applied to the
+recompressed by the greedy algorithm ({ref}`theory-greedy`) applied to the
 identity operator, $I v = u$: the energy is then
 $\frac12 \|v - u\|^2 - \frac12 \|u\|^2$, so that each correction is a
 best rank-one approximation of the remainder $u - u^{n-1}$, computed by
 alternating least squares, and is followed by an update of all the rank-one
-factors (Galerkin updates). The algorithm stops when
+factors ({ref}`theory-galerkin-updates`). The algorithm stops when
 $\|u - u^n\| \le \varepsilon \|u\|$, or after as many terms as $u$ has;
 there is no guarantee that the precision is reached with fewer terms.
 

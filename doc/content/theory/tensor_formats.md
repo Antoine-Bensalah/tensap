@@ -136,7 +136,7 @@ respect to $C^\alpha$ is therefore a linear map, given by the contraction of
 all the other tensors of the network. Evaluated at the entries of interest,
 it gives the linear problems solved at each step of the alternating
 algorithms of learning ({ref}`theory-tensor-learning`) and of the solution of
-equations (Galerkin updates).
+equations ({ref}`theory-galerkin-updates`).
 
 ## In tensap
 

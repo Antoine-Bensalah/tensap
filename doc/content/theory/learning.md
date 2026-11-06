@@ -5,7 +5,7 @@ Learning approximates a function from samples, by minimizing an empirical
 risk over a set of functions: linear models on a basis, or functional tensors
 in a low-rank format ({ref}`theory-functions`). In a tensor format, the
 minimization is done by alternating over the parameters of the format, as for
-the solution of equations (Greedy algorithms and alternating least squares), with an adaptation of the
+the solution of equations ({ref}`theory-greedy`), with an adaptation of the
 ranks and of the dimension tree.
 
 ## Empirical risk minimization
@@ -68,7 +68,7 @@ rank is increased by one at each iteration; in tree-based format, the ranks
 of the nodes with the largest estimated truncation errors are increased, a
 parameter $\theta \in [0, 1]$ controlling how many nodes are enriched at
 each iteration, as in the anisotropic greedy algorithms
-(Greedy algorithms and alternating least squares) {cite:p}`Grelier2018`.
+({ref}`theory-greedy`) {cite:p}`Grelier2018`.
 
 **Tree adaptation.** In tree-based format, the dimension tree is adapted
 during the iterations, by permutations of nodes that reduce the storage of the
