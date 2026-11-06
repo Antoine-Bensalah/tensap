@@ -8,4 +8,8 @@ and the approximation of the inverse for preconditioning.
 ```{toctree}
 :maxdepth: 1
 
+truncated_iterations
+greedy
+galerkin_updates
+inverse_approximation
 ```

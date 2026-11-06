@@ -12,7 +12,7 @@ We solve :math:`A u = b`, with
 rank-one corrections :math:`u^m = \sum_{k \le m} c_k\, w^{(1)}_k \otimes
 \dots \otimes w^{(4)}_k`. We compare the residual reached at a given rank
 with and without updates of the previous terms. See
-Greedy algorithms and alternating least squares and Galerkin updates.
+:ref:`theory-greedy` and :ref:`theory-galerkin-updates`.
 
 This example comes from the script
 ``test/non_regression_scripts/solvers/tutorial_linearsolver_update_poisson_solution.py``.

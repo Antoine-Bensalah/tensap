@@ -12,7 +12,7 @@ The system is :math:`A u = b`, with
 :math:`u(i_1, i_2, i_3)` the values at the grid points. The iterates stay
 in Tucker format; we compare their error against an exact solution, their
 ranks and the decrease of the residual. See
-Iterative methods with truncation and Greedy algorithms and alternating least squares.
+:ref:`theory-truncated-iterations` and :ref:`theory-greedy`.
 
 This example comes from the script
 ``test/non_regression_scripts/solvers/tutorial_linearsolver_tucker_poisson.py``.
@@ -85,7 +85,7 @@ def error(x):
 # a Kronecker product of matrices computed by alternating least squares.
 # A good preconditioner reduces the number of iterations, and so the
 # number of truncations, which is where most of the cost lies. See
-# Low-rank approximation of the inverse.
+# :ref:`theory-inverse-approximation`.
 P, _ = tensap.GreedyInverseApproximator(
     A, max_iterations=8, display=False
 ).solve()
