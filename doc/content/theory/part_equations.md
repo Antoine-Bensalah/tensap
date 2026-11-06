@@ -11,6 +11,7 @@ and the approximation of the inverse for preconditioning.
 truncated_iterations
 greedy
 galerkin_updates
+tree_contractions
 tt_solvers
 inverse_approximation
 ```
