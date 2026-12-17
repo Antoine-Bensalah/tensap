@@ -1,0 +1,11 @@
+## 2026-11-22T19:26:29+01:00 LaTour :: dev/general_domain/helmholtz/cabine :: bash -c python\ -W\ ignore\ -u\ r41_online.py\ --mode\ local\ --rows\ 1\ 2\ 4\ 7\ --m\ 4\ 8\ 12\;\ python\ -W\ ignore\ -u\ r41_online.py\ --mode\ global\ --rows\ 1\ 2\ 4\ 7\ --m\ 4\ 8\ 12 
+  group ('d',) basis 27 automaton dims 219 - 245
+  group ('e', 0, (0, 1, 2)) basis 9 automaton dims 32 - 40
+  group ('e', 0, (1, 2, 0)) basis 6 automaton dims 31 - 42
+  group ('e', 0, (2, 0, 1)) basis 4 automaton dims 33 - 39
+  group ('e', 1, (0, 1, 2)) basis 9 automaton dims 19 - 39
+  group ('e', 1, (1, 2, 0)) basis 8 automaton dims 30 - 38
+  group ('e', 1, (2, 0, 1)) basis 6 automaton dims 29 - 36
+  group ('e', 2, (0, 1, 2)) basis 9 automaton dims 19 - 39
+  group ('e', 2, (1, 2, 0)) basis 4 automaton dims 29 - 38
+  group ('e', 2, (2, 0, 1)) basis 8 automaton dims 26 - 39

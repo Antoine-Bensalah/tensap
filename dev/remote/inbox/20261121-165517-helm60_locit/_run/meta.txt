@@ -1,0 +1,5 @@
+id=20261121-165517-helm60_locit
+dir=dev/general_domain/poisson
+cmd=bash -c LOCAL_IT=300\ python\ -W\ ignore\ -u\ helm_tt.py\ 60\ 8\ 9\;\ LOCAL_IT=300\ python\ -W\ ignore\ -u\ helm_tt.py\ 120\ 9\ 10 
+threads=6
+mac_push_epoch=1795276517

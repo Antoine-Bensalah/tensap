@@ -1,0 +1,45 @@
+## 2026-11-23T08:39:28+01:00 LaTour :: dev/general_domain/helmholtz/cabine :: bash -c for\ r\ in\ 1\ 7\;\ do\ for\ mo\ in\ local\ global\;\ do\ python\ -W\ ignore\ -u\ r41_online.py\ --mode\ $mo\ --rows\ $r\ --m\ 8\ --snap\ 0.2\ --nodesnap\ 0.3\ \|\|\ echo\ FAIL\ $mo\ $r\;\ done\;\ done 
+  group ('d',) basis 27 automaton dims 226 - 245
+  group ('e', 0, (0, 1, 2)) basis 9 automaton dims 34 - 41
+  group ('e', 0, (1, 2, 0)) basis 9 automaton dims 20 - 42
+  group ('e', 0, (2, 0, 1)) basis 9 automaton dims 36 - 40
+  group ('e', 1, (0, 1, 2)) basis 9 automaton dims 19 - 36
+  group ('e', 1, (1, 2, 0)) basis 9 automaton dims 19 - 36
+  group ('e', 1, (2, 0, 1)) basis 9 automaton dims 21 - 36
+  group ('e', 2, (0, 1, 2)) basis 9 automaton dims 19 - 36
+  group ('e', 2, (1, 2, 0)) basis 9 automaton dims 20 - 38
+  group ('e', 2, (2, 0, 1)) basis 9 automaton dims 29 - 36
+{"mode": "local", "geom": "coarse", "snap": 0.2, "nodesnap": 0.3, "nmoved": 319, "rows": 1, "pitch": 0.75, "l0": 8, "Q": 4, "m": 8, "leaves": 3764, "pieces": 46578, "min_angle": 0.49250173376204615, "max_angle": 176.52252012728042, "frac_bad_angles": 0.02275752501180815, "t_mesh": 8.4, "t_tables": 86.5, "t_offline": 36.3, "t_online": 205.1, "max_rank_exact": 611, "max_rank_1e8": 515, "max_rank_1e4": 300}
+  group ('d',) basis 27 automaton dims 227 - 244
+  group ('e', 0, (0, 1, 2)) basis 9 automaton dims 32 - 41
+  group ('e', 0, (1, 2, 0)) basis 9 automaton dims 37 - 43
+  group ('e', 0, (2, 0, 1)) basis 9 automaton dims 22 - 41
+  group ('e', 1, (0, 1, 2)) basis 9 automaton dims 19 - 37
+  group ('e', 1, (1, 2, 0)) basis 9 automaton dims 29 - 37
+  group ('e', 1, (2, 0, 1)) basis 9 automaton dims 21 - 36
+  group ('e', 2, (0, 1, 2)) basis 9 automaton dims 19 - 36
+  group ('e', 2, (1, 2, 0)) basis 9 automaton dims 17 - 36
+  group ('e', 2, (2, 0, 1)) basis 9 automaton dims 29 - 37
+{"mode": "global", "geom": "coarse", "snap": 0.2, "nodesnap": 0.3, "nmoved": 470, "rows": 1, "pitch": 0.75, "l0": 8, "Q": 4, "m": 8, "leaves": 7310, "pieces": 46277, "min_angle": 0.6847775070088975, "max_angle": 176.52252012728042, "frac_bad_angles": 0.006871664109600882, "t_mesh": 9.8, "t_tables": 87.4, "t_offline": 35.8, "t_online": 140.8, "max_rank_exact": 774, "max_rank_1e8": 718, "max_rank_1e4": 358}
+  group ('d',) basis 27 automaton dims 227 - 247
+  group ('e', 0, (0, 1, 2)) basis 9 automaton dims 34 - 41
+  group ('e', 0, (1, 2, 0)) basis 9 automaton dims 20 - 42
+  group ('e', 0, (2, 0, 1)) basis 9 automaton dims 29 - 41
+  group ('e', 1, (0, 1, 2)) basis 9 automaton dims 19 - 36
+  group ('e', 1, (1, 2, 0)) basis 9 automaton dims 27 - 35
+  group ('e', 1, (2, 0, 1)) basis 9 automaton dims 21 - 36
+  group ('e', 2, (0, 1, 2)) basis 9 automaton dims 19 - 36
+  group ('e', 2, (1, 2, 0)) basis 9 automaton dims 19 - 38
+  group ('e', 2, (2, 0, 1)) basis 9 automaton dims 28 - 37
+{"mode": "local", "geom": "coarse", "snap": 0.2, "nodesnap": 0.3, "nmoved": 2017, "rows": 7, "pitch": 0.75, "l0": 8, "Q": 4, "m": 8, "leaves": 14450, "pieces": 49662, "min_angle": 0.49250173376204615, "max_angle": 176.52252012728042, "frac_bad_angles": 0.08320244855221295, "t_mesh": 78.4, "t_tables": 87.8, "t_offline": 40.0, "t_online": 392.8, "max_rank_exact": 616, "max_rank_1e8": 513, "max_rank_1e4": 289}
+  group ('d',) basis 27 automaton dims 226 - 244
+  group ('e', 0, (0, 1, 2)) basis 9 automaton dims 31 - 43
+  group ('e', 0, (1, 2, 0)) basis 9 automaton dims 37 - 39
+  group ('e', 0, (2, 0, 1)) basis 9 automaton dims 22 - 41
+  group ('e', 1, (0, 1, 2)) basis 9 automaton dims 19 - 37
+  group ('e', 1, (1, 2, 0)) basis 9 automaton dims 27 - 37
+  group ('e', 1, (2, 0, 1)) basis 9 automaton dims 21 - 36
+  group ('e', 2, (0, 1, 2)) basis 9 automaton dims 19 - 36
+  group ('e', 2, (1, 2, 0)) basis 9 automaton dims 17 - 38
+  group ('e', 2, (2, 0, 1)) basis 9 automaton dims 19 - 37
+{"mode": "global", "geom": "coarse", "snap": 0.2, "nodesnap": 0.3, "nmoved": 3008, "rows": 7, "pitch": 0.75, "l0": 8, "Q": 4, "m": 8, "leaves": 21434, "pieces": 43355, "min_angle": 0.6847775070088975, "max_angle": 176.52252012728042, "frac_bad_angles": 0.026156152692884328, "t_mesh": 70.5, "t_tables": 76.2, "t_offline": 37.1, "t_online": 253.5, "max_rank_exact": 774, "max_rank_1e8": 717, "max_rank_1e4": 353}

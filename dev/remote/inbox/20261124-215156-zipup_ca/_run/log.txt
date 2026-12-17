@@ -1,0 +1,22 @@
+## 2026-11-24T21:51:56+01:00 LaTour :: dev/general_domain/helmholtz/cabine :: bash -c ZIPUP=1\ NODISK=1\ python\ -W\ ignore\ -u\ bpx_hier_solve.py\ 3\;\ ZIPUP=1\ NODISK=1\ python\ -W\ ignore\ -u\ bpx_hier_solve.py\ 4 
+small: 247 pieces, l0=4, Q=2
+stage # operator 21:51:59
+  group ('d',) basis 27 automaton dims 222 - 246
+  group ('e', 0, (0, 1, 2)) basis 9 automaton dims 21 - 41
+  group ('e', 0, (1, 2, 0)) basis 7 automaton dims 20 - 39
+  group ('e', 0, (2, 0, 1)) basis 9 automaton dims 22 - 39
+  group ('e', 1, (0, 1, 2)) basis 9 automaton dims 19 - 37
+  group ('e', 1, (1, 2, 0)) basis 3 automaton dims 18 - 32
+  group ('e', 1, (2, 0, 1)) basis 7 automaton dims 18 - 39
+  group ('e', 2, (0, 1, 2)) basis 9 automaton dims 19 - 38
+  group ('e', 2, (1, 2, 0)) basis 9 automaton dims 17 - 37
+  group ('e', 2, (2, 0, 1)) basis 3 automaton dims 29 - 38
+stage # sparse reference 21:52:25
+stage # BPX: 21:52:25
+stage A = tntt.TT([torch 21:52:26
+stage C = (DinvM 21:52:26
+stage CA 21:53:27
+    zip-up core 0: rank 4
+    zip-up core 1: rank 15
+    zip-up core 2: rank 129
+    zip-up core 3: rank 863

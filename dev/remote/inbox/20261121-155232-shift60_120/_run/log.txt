@@ -1,0 +1,1 @@
+## 2026-11-21T15:52:06+01:00 LaTour :: dev/general_domain/poisson :: bash -c for\ k\ in\ 60\ 120\;\ do\ python\ -W\ ignore\ -u\ shift_tt.py\ $k\ 8\ 9\ 10\ 11\;\ done 

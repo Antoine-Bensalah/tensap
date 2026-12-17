@@ -1,0 +1,5 @@
+id=20261122-192627-r41_online
+dir=dev/general_domain/helmholtz/cabine
+cmd=bash -c python\ -W\ ignore\ -u\ r41_online.py\ --mode\ local\ --rows\ 1\ 2\ 4\ 7\ --m\ 4\ 8\ 12\;\ python\ -W\ ignore\ -u\ r41_online.py\ --mode\ global\ --rows\ 1\ 2\ 4\ 7\ --m\ 4\ 8\ 12 
+threads=6
+mac_push_epoch=1795371987

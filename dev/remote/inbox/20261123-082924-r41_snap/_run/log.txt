@@ -1,0 +1,43 @@
+## 2026-11-23T08:29:24+01:00 LaTour :: dev/general_domain/helmholtz/cabine :: bash -c for\ r\ in\ 1\ 7\;\ do\ for\ mo\ in\ local\ global\;\ do\ python\ -W\ ignore\ -u\ r41_online.py\ --mode\ $mo\ --rows\ $r\ --m\ 8\ --snap\ 0.3\ \|\|\ echo\ FAIL\ $mo\ $r\;\ done\;\ done 
+Traceback (most recent call last):
+  File "/home/antoine/work/tensap/dev/general_domain/helmholtz/cabine/r41_online.py", line 54, in <module>
+    t0 = time.time(); tabs, empty, nslot = ge.generate_tables(gm, pieces, Q, l0); t_tab = time.time() - t0
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antoine/work/tensap/dev/general_domain/helmholtz/cabine/../../poisson/generator_explicit.py", line 203, in generate_tables
+    jj, vv, sigma = oa.edge_virtual(geomT[s], geomT[t]); assert jj == j
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antoine/work/tensap/dev/general_domain/helmholtz/cabine/../../poisson/online_assembly.py", line 123, in edge_virtual
+    assert sigma in ([0, 1, 2], [1, 2, 0], [2, 0, 1]), sigma
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [0, 2, 1]
+FAIL local 1
+Traceback (most recent call last):
+  File "/home/antoine/work/tensap/dev/general_domain/helmholtz/cabine/r41_online.py", line 54, in <module>
+    t0 = time.time(); tabs, empty, nslot = ge.generate_tables(gm, pieces, Q, l0); t_tab = time.time() - t0
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antoine/work/tensap/dev/general_domain/helmholtz/cabine/../../poisson/generator_explicit.py", line 203, in generate_tables
+    jj, vv, sigma = oa.edge_virtual(geomT[s], geomT[t]); assert jj == j
+    ^^^^^^^^^^^^^
+TypeError: cannot unpack non-iterable NoneType object
+FAIL global 1
+Traceback (most recent call last):
+  File "/home/antoine/work/tensap/dev/general_domain/helmholtz/cabine/r41_online.py", line 54, in <module>
+    t0 = time.time(); tabs, empty, nslot = ge.generate_tables(gm, pieces, Q, l0); t_tab = time.time() - t0
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antoine/work/tensap/dev/general_domain/helmholtz/cabine/../../poisson/generator_explicit.py", line 203, in generate_tables
+    jj, vv, sigma = oa.edge_virtual(geomT[s], geomT[t]); assert jj == j
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antoine/work/tensap/dev/general_domain/helmholtz/cabine/../../poisson/online_assembly.py", line 123, in edge_virtual
+    assert sigma in ([0, 1, 2], [1, 2, 0], [2, 0, 1]), sigma
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [0, 2, 1]
+FAIL local 7
+Traceback (most recent call last):
+  File "/home/antoine/work/tensap/dev/general_domain/helmholtz/cabine/r41_online.py", line 54, in <module>
+    t0 = time.time(); tabs, empty, nslot = ge.generate_tables(gm, pieces, Q, l0); t_tab = time.time() - t0
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antoine/work/tensap/dev/general_domain/helmholtz/cabine/../../poisson/generator_explicit.py", line 203, in generate_tables
+    jj, vv, sigma = oa.edge_virtual(geomT[s], geomT[t]); assert jj == j
+    ^^^^^^^^^^^^^
+TypeError: cannot unpack non-iterable NoneType object
+FAIL global 7

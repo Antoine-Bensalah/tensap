@@ -1,0 +1,5 @@
+id=20261124-215156-zipup_ca
+dir=dev/general_domain/helmholtz/cabine
+cmd=bash -c ZIPUP=1\ NODISK=1\ python\ -W\ ignore\ -u\ bpx_hier_solve.py\ 3\;\ ZIPUP=1\ NODISK=1\ python\ -W\ ignore\ -u\ bpx_hier_solve.py\ 4 
+threads=6
+mac_push_epoch=1795553516

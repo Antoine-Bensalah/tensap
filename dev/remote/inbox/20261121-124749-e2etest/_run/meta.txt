@@ -1,0 +1,5 @@
+id=20261121-124749-e2etest
+dir=dev/general_domain/poisson
+cmd=python bpx_solve.py bpx2 10 12 14 
+threads=6
+mac_push_epoch=1795261669

@@ -1,0 +1,5 @@
+id=20261121-155230-helm60_120
+dir=dev/general_domain/poisson
+cmd=bash -c for\ k\ in\ 60\ 120\;\ do\ python\ -W\ ignore\ -u\ helm_tt.py\ $k\ 7\ 8\ 9\ 10\ 11\;\ done 
+threads=3
+mac_push_epoch=1795272750

@@ -1,0 +1,5 @@
+id=20261123-092119-r41_nsnap
+dir=dev/general_domain/helmholtz/cabine
+cmd=bash -c for\ r\ in\ 1\ 7\;\ do\ for\ mo\ in\ local\ global\;\ do\ python\ -W\ ignore\ -u\ r41_online.py\ --mode\ $mo\ --rows\ $r\ --m\ 8\ --snap\ 0\ --nodesnap\ 0.3\ \|\|\ echo\ FAIL\ $mo\ $r\;\ done\;\ done 
+threads=6
+mac_push_epoch=1795422079

@@ -1,0 +1,5 @@
+id=20261123-110410-r41_qmesh
+dir=dev/general_domain/helmholtz/cabine
+cmd=bash -c for\ r\ in\ 1\ 7\;\ do\ for\ mo\ in\ local\ global\;\ do\ python\ -W\ ignore\ -u\ r41_online.py\ --mesher\ q\ --mode\ $mo\ --rows\ $r\ --m\ 8\ \|\|\ echo\ FAIL\ $mo\ $r\;\ done\;\ done 
+threads=6
+mac_push_epoch=1795428250

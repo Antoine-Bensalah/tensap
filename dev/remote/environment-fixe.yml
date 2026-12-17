@@ -1,0 +1,25 @@
+# Environnement de calcul du PC fixe (WSL2 Ubuntu, Ryzen 5 5500, RTX 5070).
+# Mêmes versions que l'env pixi du Mac (TN4CFD) pour numpy/scipy/matplotlib,
+# torch en build CUDA (la RTX 5070 / Blackwell sm_120 exige CUDA >= 12.8).
+#
+#   mamba env create -f environment-fixe.yml      (fait par remote_setup.sh)
+#
+# Versions exactes installées : environment-fixe.lock.txt (pip freeze).
+name: tensap-fixe
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=1.26.4
+  - scipy=1.17
+  - matplotlib-base=3.11
+  - shapely
+  - networkx
+  - scikit-learn
+  - cxx-compiler        # pour compiler l'extension C++ de torchtt
+  - ninja
+  - tmux
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch

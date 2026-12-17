@@ -1,0 +1,5 @@
+id=20261121-210016-r41_light
+dir=dev/general_domain/helmholtz/cabine
+cmd=bash -c python\ -W\ ignore\ -u\ r41_rank.py\ --mode\ local\ --rows\ 1\ 2\ 4\ 7\ --m\ 8\ 9\;\ python\ -W\ ignore\ -u\ r41_rank.py\ --mode\ global\ --rows\ 1\ 2\ 4\ 7\ --m\ 8\ 9 
+threads=6
+mac_push_epoch=1795291216

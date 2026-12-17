@@ -1,0 +1,1 @@
+## 2026-11-21T21:50:15+01:00 LaTour :: dev/general_domain/helmholtz/cabine :: bash -c python\ -W\ ignore\ -u\ r41_rank.py\ --mode\ local\ --rows\ 1\ 2\ 4\ 7\ --m\ 8\ 9\;\ python\ -W\ ignore\ -u\ r41_rank.py\ --mode\ global\ --rows\ 1\ 2\ 4\ 7\ --m\ 8\ 9 

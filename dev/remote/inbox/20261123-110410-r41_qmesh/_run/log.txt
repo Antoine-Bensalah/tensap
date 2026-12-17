@@ -1,0 +1,48 @@
+## 2026-11-23T11:04:11+01:00 LaTour :: dev/general_domain/helmholtz/cabine :: bash -c for\ r\ in\ 1\ 7\;\ do\ for\ mo\ in\ local\ global\;\ do\ python\ -W\ ignore\ -u\ r41_online.py\ --mesher\ q\ --mode\ $mo\ --rows\ $r\ --m\ 8\ \|\|\ echo\ FAIL\ $mo\ $r\;\ done\;\ done 
+  pass 0: 16604 leaves, 1033 nodes moved, 34 bad leaves
+  group ('d',) basis 27 automaton dims 227 - 247
+  group ('e', 0, (0, 1, 2)) basis 9 automaton dims 32 - 41
+  group ('e', 0, (1, 2, 0)) basis 9 automaton dims 37 - 43
+  group ('e', 0, (2, 0, 1)) basis 9 automaton dims 33 - 41
+  group ('e', 1, (0, 1, 2)) basis 9 automaton dims 19 - 39
+  group ('e', 1, (1, 2, 0)) basis 9 automaton dims 19 - 38
+  group ('e', 1, (2, 0, 1)) basis 9 automaton dims 19 - 37
+  group ('e', 2, (0, 1, 2)) basis 9 automaton dims 19 - 39
+  group ('e', 2, (1, 2, 0)) basis 9 automaton dims 27 - 39
+  group ('e', 2, (2, 0, 1)) basis 9 automaton dims 26 - 37
+{"mesher": "q", "mode": "local", "geom": "coarse", "snap": 0.0, "nodesnap": 0.0, "nmoved": 1033, "rows": 1, "pitch": 0.75, "l0": 8, "Q": 3, "m": 8, "leaves": 16604, "pieces": 45002, "min_angle": 2.2202164960208757, "max_angle": 174.46913958847372, "frac_bad_angles": 0.0009110706190835963, "t_mesh": 32.6, "t_tables": 84.0, "t_offline": 36.5, "t_online": 94.7, "max_rank_exact": 515, "max_rank_1e8": 491, "max_rank_1e4": 270}
+  pass 0: 17561 leaves, 1012 nodes moved, 33 bad leaves
+  group ('d',) basis 27 automaton dims 227 - 247
+  group ('e', 0, (0, 1, 2)) basis 9 automaton dims 32 - 41
+  group ('e', 0, (1, 2, 0)) basis 9 automaton dims 37 - 42
+  group ('e', 0, (2, 0, 1)) basis 9 automaton dims 33 - 41
+  group ('e', 1, (0, 1, 2)) basis 9 automaton dims 29 - 39
+  group ('e', 1, (1, 2, 0)) basis 9 automaton dims 19 - 38
+  group ('e', 1, (2, 0, 1)) basis 9 automaton dims 19 - 37
+  group ('e', 2, (0, 1, 2)) basis 9 automaton dims 19 - 38
+  group ('e', 2, (1, 2, 0)) basis 9 automaton dims 27 - 39
+  group ('e', 2, (2, 0, 1)) basis 9 automaton dims 26 - 37
+{"mesher": "q", "mode": "global", "geom": "coarse", "snap": 0.0, "nodesnap": 0.0, "nmoved": 1012, "rows": 1, "pitch": 0.75, "l0": 8, "Q": 3, "m": 8, "leaves": 17561, "pieces": 45150, "min_angle": 2.2202164960208757, "max_angle": 174.46913958847372, "frac_bad_angles": 0.0007308970099667774, "t_mesh": 20.1, "t_tables": 83.9, "t_offline": 35.9, "t_online": 101.7, "max_rank_exact": 510, "max_rank_1e8": 466, "max_rank_1e4": 265}
+  pass 0: 40547 leaves, 4069 nodes moved, 142 bad leaves
+  group ('d',) basis 27 automaton dims 227 - 247
+  group ('e', 0, (0, 1, 2)) basis 9 automaton dims 32 - 41
+  group ('e', 0, (1, 2, 0)) basis 9 automaton dims 37 - 43
+  group ('e', 0, (2, 0, 1)) basis 9 automaton dims 26 - 41
+  group ('e', 1, (0, 1, 2)) basis 9 automaton dims 19 - 39
+  group ('e', 1, (1, 2, 0)) basis 9 automaton dims 19 - 38
+  group ('e', 1, (2, 0, 1)) basis 9 automaton dims 19 - 37
+  group ('e', 2, (0, 1, 2)) basis 9 automaton dims 19 - 39
+  group ('e', 2, (1, 2, 0)) basis 9 automaton dims 28 - 39
+  group ('e', 2, (2, 0, 1)) basis 9 automaton dims 26 - 37
+{"mesher": "q", "mode": "local", "geom": "coarse", "snap": 0.0, "nodesnap": 0.0, "nmoved": 4069, "rows": 7, "pitch": 0.75, "l0": 8, "Q": 3, "m": 8, "leaves": 40547, "pieces": 40754, "min_angle": 2.2202164960200546, "max_angle": 174.46913958847497, "frac_bad_angles": 0.003656082838494381, "t_mesh": 283.4, "t_tables": 71.5, "t_offline": 36.5, "t_online": 145.6, "max_rank_exact": 516, "max_rank_1e8": 492, "max_rank_1e4": 283}
+  pass 0: 41504 leaves, 4048 nodes moved, 141 bad leaves
+  group ('d',) basis 27 automaton dims 227 - 247
+  group ('e', 0, (0, 1, 2)) basis 9 automaton dims 32 - 41
+  group ('e', 0, (1, 2, 0)) basis 9 automaton dims 37 - 42
+  group ('e', 0, (2, 0, 1)) basis 9 automaton dims 26 - 41
+  group ('e', 1, (0, 1, 2)) basis 9 automaton dims 29 - 39
+  group ('e', 1, (1, 2, 0)) basis 9 automaton dims 19 - 38
+  group ('e', 1, (2, 0, 1)) basis 9 automaton dims 19 - 37
+  group ('e', 2, (0, 1, 2)) basis 9 automaton dims 19 - 38
+  group ('e', 2, (1, 2, 0)) basis 9 automaton dims 28 - 39
+  group ('e', 2, (2, 0, 1)) basis 9 automaton dims 26 - 37
